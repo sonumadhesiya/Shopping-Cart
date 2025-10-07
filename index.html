@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopping cart Web </title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Shopping Cart</h1>
+    <input type="text" id="search" placeholder="Search products here ">
+  </header>
+  <main>
+    <section id="product_data">
+      <div class="shopping">
+        <img src="Asset/laptop.webp" alt="laptop" width="69%">
+        <h2 id="shopping1">Laptop</h2>
+        <p id="price1">₹30000</p>
+        <button onclick="Addtocart(1)">Add to Cart</button>
+      </div>
+      <div class="shopping">
+        <img src="Asset/mobile.png" alt="Mobile"  width="25%">
+        <h2 id="shopping2">Mobile</h2>
+        <p id="price2">₹7000</p>
+        <button onclick="Addtocart(2)">Add to Cart</button>
+      </div>
+      <div class="shopping">
+        <img src="Asset/watch.png" alt="Watch"  width="25%">
+        <h2 id="shopping3">watch</h2>
+        <p id="price3">₹1700</p>
+        <button onclick="Addtocart(3)">Add to Cart</button>
+      </div>
+      <div class="shopping">
+        <img src="Asset/television.png" alt="TV" width="75%">
+        <h2 id="shopping4">Television</h2>
+        <p id="price4">₹25000</p>
+        <button onclick="Addtocart(4)">Add to Cart</button>
+      </div>
+    </section>
+    <section id="cartdetail">
+      <h2>My Cart</h2>
+      <div id="items"></div>
+      <p id="total">Total : ₹0</p>
+    </section>
+  </main>
+</body>
+<script src="script.js"></script>
+</html>
